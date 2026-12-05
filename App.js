@@ -1,20 +1,14 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+// 1. Import React and the Navigation component we made in Navigation.js
+import React from 'react';
+import Navigation from './Navigation.js';
 
-export default function App() {
+// 2. Main entry component that launches when the app opens
+const App = () => {
+  // 3. Display the Navigation screen switcher on the phone
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+      <Navigation/>
   );
-}
+};
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+// 4. Export App so Expo/React Native knows to run this file first
+export default App;
